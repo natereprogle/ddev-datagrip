@@ -92,6 +92,9 @@ Configuration can be modified by the user by using the `ddev datagrip config <su
 
 ## Auto Refresh
 
+> [!WARNING]
+> Currently broken in DataGrip 2026.2. See [this issue](https://github.com/natereprogle/ddev-datagrip/issues/4) for more info.
+
 If you want to install the LivePlugin plugin, you can do so in DataGrip or by running `ddev datagrip autorefresh`. The `autorefresh` command simply runs `datagrip installPlugins LivePlugin` for you, and tells you a little bit about what it does. A more detailed explanation of why this exists [can be found below](#initial-data-refresh).
 
 # Update Philosophy
